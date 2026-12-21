@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:45:08+03:00",
+  "generated_at": "2026-12-21T12:42:37+03:00",
   "timezone": "Europe/Istanbul",
   "site": "kaytim.neocities.org",
   "files": [
@@ -5122,8 +5122,8 @@
       "is_directory": false,
       "size": 1009870,
       "created_at": "Sun, 20 Sep 2026 19:54:26 -0000",
-      "updated_at": "Sun, 20 Dec 2026 23:54:29 -0000",
-      "sha1_hash": "5efcd76a1f3910331b57c04dcbcd4818dedb5f3a"
+      "updated_at": "Mon, 21 Dec 2026 02:45:09 -0000",
+      "sha1_hash": "db65bf656ef5f8d6e0b0d33fcfd98431c264af5c"
     },
     {
       "path": "fuar",
@@ -9868,6 +9868,44 @@
       "created_at": "Sun, 24 May 2026 17:44:51 -0000",
       "updated_at": "Sun, 24 May 2026 17:44:51 -0000",
       "sha1_hash": "d7f004e9d3b2eaaa8827f741356f1122dc9eb030"
+    },
+    {
+      "path": "oyssanaliz",
+      "is_directory": true,
+      "created_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "updated_at": "Mon, 21 Dec 2026 06:53:44 -0000"
+    },
+    {
+      "path": "oyssanaliz/app.js",
+      "is_directory": false,
+      "size": 56474,
+      "created_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "updated_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "sha1_hash": "45a94691079048c63eb69478f5787d0f1d4f0036"
+    },
+    {
+      "path": "oyssanaliz/index.html",
+      "is_directory": false,
+      "size": 17854,
+      "created_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "updated_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "sha1_hash": "6f57a04c51e8025f3bfe7f3388573b96e5429cf8"
+    },
+    {
+      "path": "oyssanaliz/sinav-kagidi-sablonu.html",
+      "is_directory": false,
+      "size": 8657,
+      "created_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "updated_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "sha1_hash": "93b3049a95a9a9641a2193da95e0331e2d00530a"
+    },
+    {
+      "path": "oyssanaliz/styles.css",
+      "is_directory": false,
+      "size": 20248,
+      "created_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "updated_at": "Mon, 21 Dec 2026 06:53:44 -0000",
+      "sha1_hash": "39a143a393728bf6f3cd3484c674a282ff19cf60"
     },
     {
       "path": "robots.txt",
