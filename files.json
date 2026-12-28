@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:23:32+03:00",
+  "generated_at": "2026-12-28T14:56:19+03:00",
   "timezone": "Europe/Istanbul",
   "site": "kaytim.neocities.org",
   "files": [
@@ -5122,8 +5122,8 @@
       "is_directory": false,
       "size": 1011154,
       "created_at": "Sun, 20 Sep 2026 19:54:26 -0000",
-      "updated_at": "Sun, 27 Dec 2026 23:47:50 -0000",
-      "sha1_hash": "c5f5078871159847fd875317040d01cc5e82abd3"
+      "updated_at": "Mon, 28 Dec 2026 03:23:34 -0000",
+      "sha1_hash": "4d6a01cf694af907294c0b0a9e4809941f05526e"
     },
     {
       "path": "fuar",
@@ -8262,786 +8262,6 @@
       "sha1_hash": "ce725bc4c185e42d9ccf9a2c5176590f22c2f197"
     },
     {
-      "path": "mga09",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:55 -0000"
-    },
-    {
-      "path": "mga09/Baslat-Pardus.desktop",
-      "is_directory": false,
-      "size": 270,
-      "created_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "sha1_hash": "17b44b036d8ceb63cde30f5c5ce8be242573bd7c"
-    },
-    {
-      "path": "mga09/KULLANIM.md",
-      "is_directory": false,
-      "size": 2117,
-      "created_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "sha1_hash": "7844136574f6f455daa7c3927cb5aa0668c5d388"
-    },
-    {
-      "path": "mga09/PLAN-UYUM-RAPORU.md",
-      "is_directory": false,
-      "size": 1909,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "sha1_hash": "e13e47138898803934314226a8682b0d8223291e"
-    },
-    {
-      "path": "mga09/baslat-pardus.sh",
-      "is_directory": false,
-      "size": 383,
-      "created_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "sha1_hash": "93a265f17a17e031a269f11dec60dd533ba2bbca"
-    },
-    {
-      "path": "mga09/baslat.bat",
-      "is_directory": false,
-      "size": 204,
-      "created_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "sha1_hash": "e0bd287ec39a1f6775dc896ab1ba53d7d41a1dd2"
-    },
-    {
-      "path": "mga09/cevre-koruma",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000"
-    },
-    {
-      "path": "mga09/cevre-koruma/hafta-14.html",
-      "is_directory": false,
-      "size": 17731,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "sha1_hash": "22b4d51e99962a52fb702e2a3458d0a38fb33e8f"
-    },
-    {
-      "path": "mga09/cevre-koruma/hafta-15.html",
-      "is_directory": false,
-      "size": 14421,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "sha1_hash": "ad011a03cbe1db62bff64f14980a7f6b92e85ae8"
-    },
-    {
-      "path": "mga09/cevre-koruma/hafta-16.html",
-      "is_directory": false,
-      "size": 16760,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "sha1_hash": "ab9bc6b1fabec48c793e765be4cebf5178d505ec"
-    },
-    {
-      "path": "mga09/donusum",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000"
-    },
-    {
-      "path": "mga09/donusum/hafta-31.html",
-      "is_directory": false,
-      "size": 16661,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "sha1_hash": "07eeb39a60c93da517fe18a6e68a38cb50e16b80"
-    },
-    {
-      "path": "mga09/finansal",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000"
-    },
-    {
-      "path": "mga09/finansal/hafta-34.html",
-      "is_directory": false,
-      "size": 17594,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "sha1_hash": "97fdaf2ebe800ec6381a7efa5346378e7e64bfb3"
-    },
-    {
-      "path": "mga09/fsmh",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000"
-    },
-    {
-      "path": "mga09/fsmh/hafta-21.html",
-      "is_directory": false,
-      "size": 18138,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "sha1_hash": "36ebd6c121da2c6a0ec66dc23d1f6b336abf2182"
-    },
-    {
-      "path": "mga09/fsmh/hafta-23.html",
-      "is_directory": false,
-      "size": 15963,
-      "created_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:00 -0000",
-      "sha1_hash": "c57bd91b12e57e92c1f22805d94c95b08c339320"
-    },
-    {
-      "path": "mga09/girisimcilik",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000"
-    },
-    {
-      "path": "mga09/girisimcilik/hafta-17.html",
-      "is_directory": false,
-      "size": 17100,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "sha1_hash": "56b56a53ba81333282ee2f670b675b6ecc51c1b0"
-    },
-    {
-      "path": "mga09/girisimcilik/hafta-19.html",
-      "is_directory": false,
-      "size": 16568,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "sha1_hash": "c4a0235291ec4a44bc78ce1301b82c5f860dbdec"
-    },
-    {
-      "path": "mga09/hazirlik.html",
-      "is_directory": false,
-      "size": 22709,
-      "created_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:55 -0000",
-      "sha1_hash": "6973f6c1933bb4c57e169a9f4aa52a640c8d13ed"
-    },
-    {
-      "path": "mga09/iletimin-gucu",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000"
-    },
-    {
-      "path": "mga09/iletimin-gucu/hafta-1.html",
-      "is_directory": false,
-      "size": 32813,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "sha1_hash": "3b68f947aa9c8f0b0a663181b77824a37d6999a8"
-    },
-    {
-      "path": "mga09/iletimin-gucu/hafta-2.html",
-      "is_directory": false,
-      "size": 22001,
-      "created_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:01 -0000",
-      "sha1_hash": "e699cb4b0c18e9b3513e419517a853a73d404275"
-    },
-    {
-      "path": "mga09/iletimin-gucu/hafta-3.html",
-      "is_directory": false,
-      "size": 18162,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "sha1_hash": "450dc4f9e465374950a5ad58002c40eada64d7c1"
-    },
-    {
-      "path": "mga09/iletimin-gucu/hafta-4.html",
-      "is_directory": false,
-      "size": 17652,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "sha1_hash": "53ea602224a3fd885ee9e11f223bc9d2be4b1590"
-    },
-    {
-      "path": "mga09/iletimin-gucu/hafta-5.html",
-      "is_directory": false,
-      "size": 15940,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "sha1_hash": "e16ad9c59be8ba3048a13e86e0c715c2d9ef8d45"
-    },
-    {
-      "path": "mga09/index.html",
-      "is_directory": false,
-      "size": 21351,
-      "created_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "sha1_hash": "99e103a9f3278d001823ab30dab8f723e1fc773b"
-    },
-    {
-      "path": "mga09/infografik-kartlar.html",
-      "is_directory": false,
-      "size": 10963,
-      "created_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "sha1_hash": "82de53e55fe1c4f949f138d05c44c12174f38247"
-    },
-    {
-      "path": "mga09/inovasyon",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000"
-    },
-    {
-      "path": "mga09/inovasyon/hafta-28.html",
-      "is_directory": false,
-      "size": 15436,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "sha1_hash": "de4936292564695b06c98aecfe3494201753b334"
-    },
-    {
-      "path": "mga09/isg",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000"
-    },
-    {
-      "path": "mga09/isg/hafta-10.html",
-      "is_directory": false,
-      "size": 20765,
-      "created_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:02 -0000",
-      "sha1_hash": "5c892d8cbaf737ddf5ef530d69cf775497a9f2ce"
-    },
-    {
-      "path": "mga09/isg/hafta-11.html",
-      "is_directory": false,
-      "size": 17070,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "sha1_hash": "0c0de9d6fc4ae7d6e01542638e9db89f02201b02"
-    },
-    {
-      "path": "mga09/isg/hafta-12.html",
-      "is_directory": false,
-      "size": 16860,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "sha1_hash": "188126d1766c3ed4d892a7a6ade2509b885c8a20"
-    },
-    {
-      "path": "mga09/isg/hafta-13.html",
-      "is_directory": false,
-      "size": 13881,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "sha1_hash": "6b8e13b82fc57820b0cdaf2065ca50e2bb8ed36f"
-    },
-    {
-      "path": "mga09/isg/hafta-9.html",
-      "is_directory": false,
-      "size": 11555,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "sha1_hash": "f6dd796ad024283180b65bc57eb56eb149ea74bf"
-    },
-    {
-      "path": "mga09/meslek-etigi",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000"
-    },
-    {
-      "path": "mga09/meslek-etigi/hafta-6.html",
-      "is_directory": false,
-      "size": 19739,
-      "created_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:03 -0000",
-      "sha1_hash": "39155ccc66610363682339460d9f3c5b1ae142b5"
-    },
-    {
-      "path": "mga09/meslek-etigi/hafta-7.html",
-      "is_directory": false,
-      "size": 19912,
-      "created_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "sha1_hash": "3c976ce61639c194996b8f427243bd853581610f"
-    },
-    {
-      "path": "mga09/meslek-etigi/hafta-8.html",
-      "is_directory": false,
-      "size": 14792,
-      "created_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "sha1_hash": "7932dc3d66fa9bd033a9f69628245165085b8072"
-    },
-    {
-      "path": "mga09/meslek-etigi/hafta-9.html",
-      "is_directory": false,
-      "size": 15624,
-      "created_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "sha1_hash": "6aefc599d62033cc97b7c139d944ca4ad478219e"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:04 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/Baslat-Pardus.desktop",
-      "is_directory": false,
-      "size": 270,
-      "created_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:04 -0000",
-      "sha1_hash": "17b44b036d8ceb63cde30f5c5ce8be242573bd7c"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/KULLANIM.md",
-      "is_directory": false,
-      "size": 2117,
-      "created_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "sha1_hash": "7844136574f6f455daa7c3927cb5aa0668c5d388"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/baslat-pardus.sh",
-      "is_directory": false,
-      "size": 383,
-      "created_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "sha1_hash": "93a265f17a17e031a269f11dec60dd533ba2bbca"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/baslat.bat",
-      "is_directory": false,
-      "size": 204,
-      "created_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "sha1_hash": "e0bd287ec39a1f6775dc896ab1ba53d7d41a1dd2"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/cevre-koruma",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/cevre-koruma/hafta-14.html",
-      "is_directory": false,
-      "size": 17475,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "sha1_hash": "281484195b0402016353f6ef713938565fab6536"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/cevre-koruma/hafta-15.html",
-      "is_directory": false,
-      "size": 14220,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "sha1_hash": "6fa4e4ca72358c52e8f7e5108f85d0b7c61faed3"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/cevre-koruma/hafta-16.html",
-      "is_directory": false,
-      "size": 16533,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "sha1_hash": "5ae7552a138ff44886ccd330fed73c2ad01b92b9"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/donusum",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/donusum/hafta-31.html",
-      "is_directory": false,
-      "size": 16425,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "sha1_hash": "834a8f16c4023d1d780d1cdcff022534b7dac66c"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/finansal",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/finansal/hafta-34.html",
-      "is_directory": false,
-      "size": 17382,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "sha1_hash": "9bbd117c74dbbc49091c4856e85f2858fef5024e"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/fsmh",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/fsmh/hafta-21.html",
-      "is_directory": false,
-      "size": 17842,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "sha1_hash": "0ecaf290750737e25fb8015d737a8261b57ea138"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/fsmh/hafta-23.html",
-      "is_directory": false,
-      "size": 15743,
-      "created_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:09 -0000",
-      "sha1_hash": "c63346556b45a3bb66775ef83aafd0c93f1c3c69"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/girisimcilik",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/girisimcilik/hafta-17.html",
-      "is_directory": false,
-      "size": 16876,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "sha1_hash": "d4a07ded0ef9f553b190c9e48b902c2c2f240210"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/girisimcilik/hafta-19.html",
-      "is_directory": false,
-      "size": 16212,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "sha1_hash": "06c42f8625b9aa16f2448a9a68dffc60ece8e2ec"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/hazirlik.html",
-      "is_directory": false,
-      "size": 22302,
-      "created_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "sha1_hash": "a41d1b0b5ec41ac9ec2d2e8418b10ca500327832"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu/hafta-1.html",
-      "is_directory": false,
-      "size": 32813,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "sha1_hash": "3b68f947aa9c8f0b0a663181b77824a37d6999a8"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu/hafta-2.html",
-      "is_directory": false,
-      "size": 22001,
-      "created_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:10 -0000",
-      "sha1_hash": "e699cb4b0c18e9b3513e419517a853a73d404275"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu/hafta-3.html",
-      "is_directory": false,
-      "size": 18162,
-      "created_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "sha1_hash": "450dc4f9e465374950a5ad58002c40eada64d7c1"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu/hafta-4.html",
-      "is_directory": false,
-      "size": 17652,
-      "created_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "sha1_hash": "53ea602224a3fd885ee9e11f223bc9d2be4b1590"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/iletimin-gucu/hafta-5.html",
-      "is_directory": false,
-      "size": 15940,
-      "created_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "sha1_hash": "e16ad9c59be8ba3048a13e86e0c715c2d9ef8d45"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/index.html",
-      "is_directory": false,
-      "size": 17790,
-      "created_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "sha1_hash": "8e1d45083d3fb1aa4cf432e24993b08a3d903cef"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/infografik-kartlar.html",
-      "is_directory": false,
-      "size": 10963,
-      "created_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:05 -0000",
-      "sha1_hash": "82de53e55fe1c4f949f138d05c44c12174f38247"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/inovasyon",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:11 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/inovasyon/hafta-28.html",
-      "is_directory": false,
-      "size": 15218,
-      "created_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:11 -0000",
-      "sha1_hash": "53c3f83a6c735e5cd13e81ee5f37b0030b7e566d"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:12 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg/hafta-10.html",
-      "is_directory": false,
-      "size": 20498,
-      "created_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "sha1_hash": "89c5e5f9e0471f24ff8405437d8f0be70b5194bf"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg/hafta-11.html",
-      "is_directory": false,
-      "size": 16829,
-      "created_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "sha1_hash": "680be95597d5e6761aa236b8629bc31dbc83c59a"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg/hafta-12.html",
-      "is_directory": false,
-      "size": 16644,
-      "created_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "sha1_hash": "974f84c6b99b2a6dee71735d4eddb7fc246dc3d1"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg/hafta-13.html",
-      "is_directory": false,
-      "size": 13674,
-      "created_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:12 -0000",
-      "sha1_hash": "9f1beb2371ae0a8101ad7949c83addb17c11359d"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/isg/hafta-9.html",
-      "is_directory": false,
-      "size": 11555,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "sha1_hash": "f6dd796ad024283180b65bc57eb56eb149ea74bf"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/meslek-etigi",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/meslek-etigi/hafta-6.html",
-      "is_directory": false,
-      "size": 19739,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "sha1_hash": "39155ccc66610363682339460d9f3c5b1ae142b5"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/meslek-etigi/hafta-7.html",
-      "is_directory": false,
-      "size": 19912,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "sha1_hash": "3c976ce61639c194996b8f427243bd853581610f"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/meslek-etigi/hafta-8.html",
-      "is_directory": false,
-      "size": 14792,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "sha1_hash": "7932dc3d66fa9bd033a9f69628245165085b8072"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/meslek-etigi/hafta-9.html",
-      "is_directory": false,
-      "size": 15624,
-      "created_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:13 -0000",
-      "sha1_hash": "6aefc599d62033cc97b7c139d944ca4ad478219e"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/mga9-infografik.js",
-      "is_directory": false,
-      "size": 22826,
-      "created_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "sha1_hash": "38cd641527bad177e693a255e256a578a425474f"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/mga9-kanca.js",
-      "is_directory": false,
-      "size": 9211,
-      "created_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "sha1_hash": "1fd7c73d7abcf9fc850e757f88422fa1234557fc"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/mga9-miniquiz.js",
-      "is_directory": false,
-      "size": 48772,
-      "created_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:06 -0000",
-      "sha1_hash": "4f69d1fb22db31ee90739a9cf8ee2dfd554013ab"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/muhasebe-ornekler.js",
-      "is_directory": false,
-      "size": 59110,
-      "created_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "sha1_hash": "30cedcd29ad765080676e60e4c2d9e1fc505675c"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/ogretmen-rehberi.html",
-      "is_directory": false,
-      "size": 23335,
-      "created_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "sha1_hash": "352bc178737e5bb5158a09ccad01492a861b7d95"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/ortak.css",
-      "is_directory": false,
-      "size": 32814,
-      "created_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "sha1_hash": "20e6b5c1bf90eedcb07b377359f0a340fc0df181"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/ortak.js",
-      "is_directory": false,
-      "size": 46467,
-      "created_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:07 -0000",
-      "sha1_hash": "fb33e3d160bec19cbe9bb231cd17c53e7a1cecfd"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/ozet.html",
-      "is_directory": false,
-      "size": 15559,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "sha1_hash": "dab6eef9ef78cb2b6506198def07f183ec5075d5"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/teknoloji",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:14 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:14 -0000"
-    },
-    {
-      "path": "mga09/mg9-neocities-hafif/teknoloji/hafta-25.html",
-      "is_directory": false,
-      "size": 15628,
-      "created_at": "Mon, 19 Oct 2026 20:52:14 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:14 -0000",
-      "sha1_hash": "a779ec6b806719be3b17507e1fe9e37f7dafaf0f"
-    },
-    {
-      "path": "mga09/mga9-infografik.js",
-      "is_directory": false,
-      "size": 22826,
-      "created_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "sha1_hash": "38cd641527bad177e693a255e256a578a425474f"
-    },
-    {
-      "path": "mga09/mga9-kanca.js",
-      "is_directory": false,
-      "size": 9211,
-      "created_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:56 -0000",
-      "sha1_hash": "1fd7c73d7abcf9fc850e757f88422fa1234557fc"
-    },
-    {
-      "path": "mga09/mga9-miniquiz.js",
-      "is_directory": false,
-      "size": 48772,
-      "created_at": "Mon, 19 Oct 2026 20:51:57 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:57 -0000",
-      "sha1_hash": "4f69d1fb22db31ee90739a9cf8ee2dfd554013ab"
-    },
-    {
-      "path": "mga09/muhasebe-ornekler.js",
-      "is_directory": false,
-      "size": 59110,
-      "created_at": "Mon, 19 Oct 2026 20:51:57 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:57 -0000",
-      "sha1_hash": "30cedcd29ad765080676e60e4c2d9e1fc505675c"
-    },
-    {
-      "path": "mga09/ogretmen-rehberi.html",
-      "is_directory": false,
-      "size": 23739,
-      "created_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "sha1_hash": "08380d77f708b070ab33678ee982e3ff5a0eb014"
-    },
-    {
-      "path": "mga09/ortak.css",
-      "is_directory": false,
-      "size": 35124,
-      "created_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "sha1_hash": "d269b9f77344c84202668540e82911d170488f20"
-    },
-    {
-      "path": "mga09/ortak.js",
-      "is_directory": false,
-      "size": 51789,
-      "created_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:58 -0000",
-      "sha1_hash": "48465b37c42e56a14e2adffdfbc218602c247db3"
-    },
-    {
-      "path": "mga09/ozet.html",
-      "is_directory": false,
-      "size": 21986,
-      "created_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:51:59 -0000",
-      "sha1_hash": "63eaa2603d333747e53b5081da1d56da172da250"
-    },
-    {
-      "path": "mga09/teknoloji",
-      "is_directory": true,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000"
-    },
-    {
-      "path": "mga09/teknoloji/hafta-25.html",
-      "is_directory": false,
-      "size": 15842,
-      "created_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "updated_at": "Mon, 19 Oct 2026 20:52:08 -0000",
-      "sha1_hash": "f1d37a0880435cbd26cd7fc0d8a83e25f8345c02"
-    },
-    {
       "path": "mga2027eski.html",
       "is_directory": false,
       "size": 1111280,
@@ -9452,398 +8672,530 @@
       "sha1_hash": "f1d37a0880435cbd26cd7fc0d8a83e25f8345c02"
     },
     {
-      "path": "mga99",
+      "path": "mga_sunum",
       "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:54 -0000"
+      "created_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:03 -0000"
     },
     {
-      "path": "mga99/Baslat-Pardus.desktop",
+      "path": "mga_sunum/MESLEKİ GELİŞİM ATÖLYESİ 9 (Ortak).pdf",
       "is_directory": false,
-      "size": 270,
-      "created_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "sha1_hash": "17b44b036d8ceb63cde30f5c5ce8be242573bd7c"
+      "size": 16615352,
+      "created_at": "Mon, 28 Dec 2026 09:08:31 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:31 -0000",
+      "sha1_hash": "700543b7b04053a736ac78884a1169a030184a35"
     },
     {
-      "path": "mga99/KULLANIM.md",
+      "path": "mga_sunum/gen2.py",
       "is_directory": false,
-      "size": 2117,
-      "created_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "sha1_hash": "7844136574f6f455daa7c3927cb5aa0668c5d388"
+      "size": 19027,
+      "created_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "sha1_hash": "b2e241807ad5fd55b941145681afdd97abf9433c"
     },
     {
-      "path": "mga99/PLAN-UYUM-RAPORU.md",
+      "path": "mga_sunum/gen3.py",
       "is_directory": false,
-      "size": 1909,
-      "created_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "sha1_hash": "e13e47138898803934314226a8682b0d8223291e"
+      "size": 14096,
+      "created_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "sha1_hash": "8b720a9ce2d7f4ff39b687b79059f45edea1c5f7"
     },
     {
-      "path": "mga99/baslat-pardus.sh",
+      "path": "mga_sunum/gen4.py",
       "is_directory": false,
-      "size": 383,
-      "created_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "sha1_hash": "93a265f17a17e031a269f11dec60dd533ba2bbca"
+      "size": 17569,
+      "created_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:03 -0000",
+      "sha1_hash": "ce3dbc4031ab94ed821658197f63cedf3f9585d1"
     },
     {
-      "path": "mga99/baslat.bat",
+      "path": "mga_sunum/gen5.py",
       "is_directory": false,
-      "size": 204,
-      "created_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:54 -0000",
-      "sha1_hash": "e0bd287ec39a1f6775dc896ab1ba53d7d41a1dd2"
+      "size": 44190,
+      "created_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "sha1_hash": "7c699df237ad8ccd99b289ef60e54d25f881801a"
     },
     {
-      "path": "mga99/cevre-koruma",
+      "path": "mga_sunum/gen6.py",
+      "is_directory": false,
+      "size": 26871,
+      "created_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "sha1_hash": "355f15dfed15c5739531192bb4585bb9cb54e6c9"
+    },
+    {
+      "path": "mga_sunum/gen7.py",
+      "is_directory": false,
+      "size": 7969,
+      "created_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:04 -0000",
+      "sha1_hash": "8d0f4e8b8ddbef7bbf1fd5b95b61a58dd281f8e3"
+    },
+    {
+      "path": "mga_sunum/index.html",
+      "is_directory": false,
+      "size": 509332,
+      "created_at": "Mon, 28 Dec 2026 09:08:05 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:05 -0000",
+      "sha1_hash": "2b20217ede68b5d285af9fe98f20f3105185e801"
+    },
+    {
+      "path": "mga_sunum/kaynak",
       "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:58 -0000"
+      "created_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:32 -0000"
     },
     {
-      "path": "mga99/cevre-koruma/hafta-14.html",
+      "path": "mga_sunum/kaynak/build.js",
       "is_directory": false,
-      "size": 17731,
-      "created_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "sha1_hash": "22b4d51e99962a52fb702e2a3458d0a38fb33e8f"
+      "size": 3605,
+      "created_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "sha1_hash": "d45313bd3d1e8d76c0d0d26c0190edfdff660eea"
     },
     {
-      "path": "mga99/cevre-koruma/hafta-15.html",
+      "path": "mga_sunum/kaynak/haftalar",
+      "is_directory": true,
+      "created_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:47 -0000"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h01.js",
       "is_directory": false,
-      "size": 14421,
-      "created_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "sha1_hash": "ad011a03cbe1db62bff64f14980a7f6b92e85ae8"
+      "size": 8189,
+      "created_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "sha1_hash": "87807c439b97e4fe61d400298fc5ad209f4a8a4b"
     },
     {
-      "path": "mga99/cevre-koruma/hafta-16.html",
+      "path": "mga_sunum/kaynak/haftalar/h02.js",
+      "is_directory": false,
+      "size": 6542,
+      "created_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "sha1_hash": "4b7f16f3996c662844dda1204fabf1f3e9dbd102"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h03.js",
+      "is_directory": false,
+      "size": 7605,
+      "created_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "sha1_hash": "3126c1a4626ccdc9dea9f2d63e08938cff18163f"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h04.js",
+      "is_directory": false,
+      "size": 6989,
+      "created_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "sha1_hash": "252efcee1725013848c0c40224adb243a23ea142"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h05.js",
+      "is_directory": false,
+      "size": 7624,
+      "created_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "sha1_hash": "83532f46630142cd9cb61ff22044f46902bbd967"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h06.js",
+      "is_directory": false,
+      "size": 7109,
+      "created_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "sha1_hash": "9f1945e82320d9fc957ddb68518a8202d0f21c5a"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h07.js",
+      "is_directory": false,
+      "size": 7143,
+      "created_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:48 -0000",
+      "sha1_hash": "39f62cf014244a538921d4826c67cd0d64f08a9f"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h08.js",
+      "is_directory": false,
+      "size": 6582,
+      "created_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "sha1_hash": "2673d838cf8ce9341b726dff8e47c88e80c37909"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h09.js",
+      "is_directory": false,
+      "size": 9095,
+      "created_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "sha1_hash": "c0f32e26438327139982e2694cfd6d918af5b9b1"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h10.js",
+      "is_directory": false,
+      "size": 9781,
+      "created_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "sha1_hash": "4b794981ea7d00c670f1702d4f483ec80f11092e"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h11.js",
+      "is_directory": false,
+      "size": 7279,
+      "created_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:49 -0000",
+      "sha1_hash": "6c9128d23942c226d1e29a3bd4ff2fa034594176"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h12.js",
+      "is_directory": false,
+      "size": 10592,
+      "created_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "sha1_hash": "d1e47d1d001b88e5cc63e52612ad3e528c06ccd4"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h13.js",
+      "is_directory": false,
+      "size": 12135,
+      "created_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "sha1_hash": "f97fd6a8ca8e3036d75a354821fc406f8bef1cf9"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h14.js",
+      "is_directory": false,
+      "size": 7952,
+      "created_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "sha1_hash": "1612ed19e30423f60b356401d8a44042661456df"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h15.js",
+      "is_directory": false,
+      "size": 8374,
+      "created_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:50 -0000",
+      "sha1_hash": "387fc1e23172db48d429c25b79cba4367665248b"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h16.js",
+      "is_directory": false,
+      "size": 15949,
+      "created_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "sha1_hash": "888727006a27f0343d2ddf8d09ba79509879dcd9"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h17.js",
+      "is_directory": false,
+      "size": 8972,
+      "created_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "sha1_hash": "723779f8fbb53df9fb714a80a74de33362ae6802"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h18.js",
+      "is_directory": false,
+      "size": 9143,
+      "created_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "sha1_hash": "7196345e2fb3148ca05ca0a26321a18369a371c4"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h19.js",
+      "is_directory": false,
+      "size": 9250,
+      "created_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "sha1_hash": "3c65f93451b47002265f6013066dbe69b3a52f00"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h20.js",
+      "is_directory": false,
+      "size": 13441,
+      "created_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:51 -0000",
+      "sha1_hash": "e8584b4a0d66e87dfa3c944ba7b17f19cae081ae"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h21.js",
+      "is_directory": false,
+      "size": 11807,
+      "created_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "sha1_hash": "917e2e8d0014db72ba9b7542c1d2561ff69ca5a9"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h22.js",
+      "is_directory": false,
+      "size": 8612,
+      "created_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "sha1_hash": "3a62d1c963067a60baa509104a589d7eb7eddd1f"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h23.js",
+      "is_directory": false,
+      "size": 10546,
+      "created_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "sha1_hash": "ab43aba140951c2158e6deee1bde1b03a3b65091"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h24.js",
+      "is_directory": false,
+      "size": 10881,
+      "created_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:52 -0000",
+      "sha1_hash": "62e46ca5329c0ea6cede4538dac28c90b3c4b137"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h25.js",
+      "is_directory": false,
+      "size": 9731,
+      "created_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "sha1_hash": "76d23665dfbf93594f303329b3a9da9cd75146d7"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h26.js",
+      "is_directory": false,
+      "size": 9231,
+      "created_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "sha1_hash": "061708cc8ff5f420f08e08c3fc0cc7880fffe728"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h27.js",
+      "is_directory": false,
+      "size": 11608,
+      "created_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "sha1_hash": "97288390a139c24b4c674c494bc530b91312f975"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h28.js",
+      "is_directory": false,
+      "size": 8279,
+      "created_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:53 -0000",
+      "sha1_hash": "6961e2e367c9e9e06f92b2453f1fe15f8e6311d2"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h29.js",
+      "is_directory": false,
+      "size": 13333,
+      "created_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "sha1_hash": "b3ea14456b6d1695892d5c20351dba1db0b2a3e8"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h30.js",
+      "is_directory": false,
+      "size": 11541,
+      "created_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "sha1_hash": "05692da86863ba9d608b2a18ebca10269767b9df"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h31.js",
+      "is_directory": false,
+      "size": 11641,
+      "created_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "sha1_hash": "5d1a33d5eae470e77526ba053e4b9c66127da00d"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h32.js",
+      "is_directory": false,
+      "size": 11411,
+      "created_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:54 -0000",
+      "sha1_hash": "36904d47eb4839b220825f21b18dfcec0fba484f"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h33.js",
       "is_directory": false,
       "size": 16760,
-      "created_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:58 -0000",
-      "sha1_hash": "ab9bc6b1fabec48c793e765be4cebf5178d505ec"
+      "created_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "sha1_hash": "26953cdfa4affe2d2bb6fb2aaea3168b83fcab0f"
     },
     {
-      "path": "mga99/donusum",
+      "path": "mga_sunum/kaynak/haftalar/h34.js",
+      "is_directory": false,
+      "size": 17859,
+      "created_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "sha1_hash": "6b55ebd82a1c11cca747282b5474108a0fcd16f6"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h35.js",
+      "is_directory": false,
+      "size": 12392,
+      "created_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "sha1_hash": "5f5e51d47699cd2f6a5ecb87b5978e084b2a3cdf"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h36.js",
+      "is_directory": false,
+      "size": 3993,
+      "created_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "sha1_hash": "9d9047d945da79bbe07510d0da8b52d9b1f22a43"
+    },
+    {
+      "path": "mga_sunum/kaynak/haftalar/h37.js",
+      "is_directory": false,
+      "size": 1679,
+      "created_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:55 -0000",
+      "sha1_hash": "778c4a25a7227c75206fb2962b8fec994530a937"
+    },
+    {
+      "path": "mga_sunum/kaynak/template.html",
+      "is_directory": false,
+      "size": 41122,
+      "created_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "sha1_hash": "016ff0113590258eefb67f4e23b8f00e1a8fb26a"
+    },
+    {
+      "path": "mga_sunum/kaynak/units.js",
+      "is_directory": false,
+      "size": 1311,
+      "created_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "sha1_hash": "1b525b7bda93423e3876ddf2aa6c5e6056dbfe91"
+    },
+    {
+      "path": "mga_sunum/kitap",
       "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000"
+      "created_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:44 -0000"
     },
     {
-      "path": "mga99/donusum/hafta-31.html",
+      "path": "mga_sunum/kitap/ders-kitabi.pdf",
       "is_directory": false,
-      "size": 16661,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "sha1_hash": "07eeb39a60c93da517fe18a6e68a38cb50e16b80"
+      "size": 16615352,
+      "created_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "sha1_hash": "700543b7b04053a736ac78884a1169a030184a35"
     },
     {
-      "path": "mga99/finansal",
+      "path": "mga_sunum/ozet",
       "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000"
+      "created_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:44 -0000"
     },
     {
-      "path": "mga99/finansal/hafta-34.html",
+      "path": "mga_sunum/ozet/h01-h03.md",
       "is_directory": false,
-      "size": 17594,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "sha1_hash": "97fdaf2ebe800ec6381a7efa5346378e7e64bfb3"
+      "size": 5532,
+      "created_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "sha1_hash": "f344d9c7145203fecdb95ddba08e653893a89359"
     },
     {
-      "path": "mga99/fsmh",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000"
-    },
-    {
-      "path": "mga99/fsmh/hafta-21.html",
+      "path": "mga_sunum/ozet/h04-h06.md",
       "is_directory": false,
-      "size": 18138,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "sha1_hash": "36ebd6c121da2c6a0ec66dc23d1f6b336abf2182"
+      "size": 4858,
+      "created_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:44 -0000",
+      "sha1_hash": "7200609749f1061ac059d59bae91e77c8da1de80"
     },
     {
-      "path": "mga99/fsmh/hafta-23.html",
+      "path": "mga_sunum/ozet/h07-h09.md",
       "is_directory": false,
-      "size": 15963,
-      "created_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:59 -0000",
-      "sha1_hash": "c57bd91b12e57e92c1f22805d94c95b08c339320"
+      "size": 4803,
+      "created_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "sha1_hash": "50d1faf3a9fca8458763d292b3253378357dd0a0"
     },
     {
-      "path": "mga99/girisimcilik",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000"
-    },
-    {
-      "path": "mga99/girisimcilik/hafta-17.html",
+      "path": "mga_sunum/ozet/h10-h12.md",
       "is_directory": false,
-      "size": 17100,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "sha1_hash": "56b56a53ba81333282ee2f670b675b6ecc51c1b0"
+      "size": 4786,
+      "created_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "sha1_hash": "c8494010e00abca0df0becd5d42603a71a3025f5"
     },
     {
-      "path": "mga99/girisimcilik/hafta-19.html",
+      "path": "mga_sunum/ozet/h13-h15.md",
       "is_directory": false,
-      "size": 16568,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "sha1_hash": "c4a0235291ec4a44bc78ce1301b82c5f860dbdec"
+      "size": 6615,
+      "created_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "sha1_hash": "09f05ed6d10643a8741cca1fb5ec18e2ca517bc7"
     },
     {
-      "path": "mga99/hazirlik.html",
+      "path": "mga_sunum/ozet/h16-h18.md",
       "is_directory": false,
-      "size": 22709,
-      "created_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "sha1_hash": "6973f6c1933bb4c57e169a9f4aa52a640c8d13ed"
+      "size": 5946,
+      "created_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "sha1_hash": "c1a1ce23ef508deb7470078f75d492f06af054e9"
     },
     {
-      "path": "mga99/iletimin-gucu",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000"
-    },
-    {
-      "path": "mga99/iletimin-gucu/hafta-1.html",
+      "path": "mga_sunum/ozet/h19-h21.md",
       "is_directory": false,
-      "size": 32813,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "sha1_hash": "3b68f947aa9c8f0b0a663181b77824a37d6999a8"
+      "size": 9498,
+      "created_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:45 -0000",
+      "sha1_hash": "daf810485cb0c5ea9ddffe5d0f4d32d39b614c01"
     },
     {
-      "path": "mga99/iletimin-gucu/hafta-2.html",
+      "path": "mga_sunum/ozet/h22-h24.md",
       "is_directory": false,
-      "size": 22001,
-      "created_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:00 -0000",
-      "sha1_hash": "e699cb4b0c18e9b3513e419517a853a73d404275"
+      "size": 8635,
+      "created_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "sha1_hash": "54674088a7e5fc1fbd173df82c7a143bc2d240fa"
     },
     {
-      "path": "mga99/iletimin-gucu/hafta-3.html",
+      "path": "mga_sunum/ozet/h25-h27.md",
       "is_directory": false,
-      "size": 18162,
-      "created_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "sha1_hash": "450dc4f9e465374950a5ad58002c40eada64d7c1"
+      "size": 8577,
+      "created_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "sha1_hash": "0a08b08949f7d639da5229e94297258a57ad0a9a"
     },
     {
-      "path": "mga99/iletimin-gucu/hafta-4.html",
+      "path": "mga_sunum/ozet/h28-h30.md",
       "is_directory": false,
-      "size": 17652,
-      "created_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "sha1_hash": "53ea602224a3fd885ee9e11f223bc9d2be4b1590"
+      "size": 7474,
+      "created_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "sha1_hash": "d467f688d7f5ead3edf3a5a1f73c15f6017b9667"
     },
     {
-      "path": "mga99/iletimin-gucu/hafta-5.html",
+      "path": "mga_sunum/ozet/h31-h33.md",
       "is_directory": false,
-      "size": 15940,
-      "created_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "sha1_hash": "e16ad9c59be8ba3048a13e86e0c715c2d9ef8d45"
+      "size": 10558,
+      "created_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:46 -0000",
+      "sha1_hash": "134ff74ff28081e956f002ea01581f38fc3fcc6c"
     },
     {
-      "path": "mga99/index.html",
+      "path": "mga_sunum/ozet/h34-h35.md",
       "is_directory": false,
-      "size": 21351,
-      "created_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "sha1_hash": "99e103a9f3278d001823ab30dab8f723e1fc773b"
+      "size": 7890,
+      "created_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:47 -0000",
+      "sha1_hash": "b58048e9afd97ecfce24ca7cda600305de2bb1c1"
     },
     {
-      "path": "mga99/infografik-kartlar.html",
+      "path": "mga_sunum/uret.py",
       "is_directory": false,
-      "size": 10963,
-      "created_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "sha1_hash": "82de53e55fe1c4f949f138d05c44c12174f38247"
-    },
-    {
-      "path": "mga99/inovasyon",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:01 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:01 -0000"
-    },
-    {
-      "path": "mga99/inovasyon/hafta-28.html",
-      "is_directory": false,
-      "size": 15436,
-      "created_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "sha1_hash": "de4936292564695b06c98aecfe3494201753b334"
-    },
-    {
-      "path": "mga99/isg",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:02 -0000"
-    },
-    {
-      "path": "mga99/isg/hafta-10.html",
-      "is_directory": false,
-      "size": 20765,
-      "created_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "sha1_hash": "5c892d8cbaf737ddf5ef530d69cf775497a9f2ce"
-    },
-    {
-      "path": "mga99/isg/hafta-11.html",
-      "is_directory": false,
-      "size": 17070,
-      "created_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "sha1_hash": "0c0de9d6fc4ae7d6e01542638e9db89f02201b02"
-    },
-    {
-      "path": "mga99/isg/hafta-12.html",
-      "is_directory": false,
-      "size": 16860,
-      "created_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:02 -0000",
-      "sha1_hash": "188126d1766c3ed4d892a7a6ade2509b885c8a20"
-    },
-    {
-      "path": "mga99/isg/hafta-13.html",
-      "is_directory": false,
-      "size": 13881,
-      "created_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "sha1_hash": "6b8e13b82fc57820b0cdaf2065ca50e2bb8ed36f"
-    },
-    {
-      "path": "mga99/isg/hafta-9.html",
-      "is_directory": false,
-      "size": 11555,
-      "created_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "sha1_hash": "f6dd796ad024283180b65bc57eb56eb149ea74bf"
-    },
-    {
-      "path": "mga99/meslek-etigi",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:03 -0000"
-    },
-    {
-      "path": "mga99/meslek-etigi/hafta-6.html",
-      "is_directory": false,
-      "size": 19739,
-      "created_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "sha1_hash": "39155ccc66610363682339460d9f3c5b1ae142b5"
-    },
-    {
-      "path": "mga99/meslek-etigi/hafta-7.html",
-      "is_directory": false,
-      "size": 19912,
-      "created_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:03 -0000",
-      "sha1_hash": "3c976ce61639c194996b8f427243bd853581610f"
-    },
-    {
-      "path": "mga99/meslek-etigi/hafta-8.html",
-      "is_directory": false,
-      "size": 14792,
-      "created_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "sha1_hash": "7932dc3d66fa9bd033a9f69628245165085b8072"
-    },
-    {
-      "path": "mga99/meslek-etigi/hafta-9.html",
-      "is_directory": false,
-      "size": 15624,
-      "created_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "sha1_hash": "6aefc599d62033cc97b7c139d944ca4ad478219e"
-    },
-    {
-      "path": "mga99/mga9-infografik.js",
-      "is_directory": false,
-      "size": 22826,
-      "created_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:55 -0000",
-      "sha1_hash": "38cd641527bad177e693a255e256a578a425474f"
-    },
-    {
-      "path": "mga99/mga9-kanca.js",
-      "is_directory": false,
-      "size": 9211,
-      "created_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "sha1_hash": "1fd7c73d7abcf9fc850e757f88422fa1234557fc"
-    },
-    {
-      "path": "mga99/mga9-miniquiz.js",
-      "is_directory": false,
-      "size": 48772,
-      "created_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "sha1_hash": "4f69d1fb22db31ee90739a9cf8ee2dfd554013ab"
-    },
-    {
-      "path": "mga99/muhasebe-ornekler.js",
-      "is_directory": false,
-      "size": 59110,
-      "created_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:56 -0000",
-      "sha1_hash": "30cedcd29ad765080676e60e4c2d9e1fc505675c"
-    },
-    {
-      "path": "mga99/ogretmen-rehberi.html",
-      "is_directory": false,
-      "size": 23739,
-      "created_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "sha1_hash": "08380d77f708b070ab33678ee982e3ff5a0eb014"
-    },
-    {
-      "path": "mga99/ortak.css",
-      "is_directory": false,
-      "size": 35124,
-      "created_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "sha1_hash": "d269b9f77344c84202668540e82911d170488f20"
-    },
-    {
-      "path": "mga99/ortak.js",
-      "is_directory": false,
-      "size": 51789,
-      "created_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "sha1_hash": "48465b37c42e56a14e2adffdfbc218602c247db3"
-    },
-    {
-      "path": "mga99/ozet.html",
-      "is_directory": false,
-      "size": 21986,
-      "created_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:16:57 -0000",
-      "sha1_hash": "63eaa2603d333747e53b5081da1d56da172da250"
-    },
-    {
-      "path": "mga99/teknoloji",
-      "is_directory": true,
-      "created_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:04 -0000"
-    },
-    {
-      "path": "mga99/teknoloji/hafta-25.html",
-      "is_directory": false,
-      "size": 15842,
-      "created_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "updated_at": "Tue, 20 Oct 2026 04:17:04 -0000",
-      "sha1_hash": "f1d37a0880435cbd26cd7fc0d8a83e25f8345c02"
+      "size": 14705,
+      "created_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "updated_at": "Mon, 28 Dec 2026 09:08:32 -0000",
+      "sha1_hash": "0d90b21a413e3b0fa28682cc3a37ecf55db771ce"
     },
     {
       "path": "muhasebe_portali.html",
