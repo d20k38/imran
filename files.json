@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:15:22+03:00",
+  "generated_at": "2026-12-30T04:20:15+03:00",
   "timezone": "Europe/Istanbul",
   "site": "kaytim.neocities.org",
   "files": [
@@ -1856,6 +1856,22 @@
       "created_at": "Mon, 21 Sep 2026 21:39:31 -0000",
       "updated_at": "Mon, 21 Sep 2026 21:39:31 -0000",
       "sha1_hash": "af11cfd344af8d8a61373c0f5a979a12d50a428e"
+    },
+    {
+      "path": "calisma2-mga.pdf",
+      "is_directory": false,
+      "size": 259378,
+      "created_at": "Tue, 29 Dec 2026 20:32:32 -0000",
+      "updated_at": "Tue, 29 Dec 2026 20:32:32 -0000",
+      "sha1_hash": "1909a6340020e04ca3f99c8564cfb594f6f69537"
+    },
+    {
+      "path": "calisma2.html",
+      "is_directory": false,
+      "size": 19241,
+      "created_at": "Tue, 29 Dec 2026 20:33:19 -0000",
+      "updated_at": "Tue, 29 Dec 2026 20:33:19 -0000",
+      "sha1_hash": "d1156b9dd90a0c9a7556cc7be59024f08f6786c2"
     },
     {
       "path": "cokdersyars.html",
@@ -5126,12 +5142,28 @@
       "sha1_hash": "2741b4705565d8a5aae6ef553cf7f12aad094149"
     },
     {
+      "path": "ekonomi2snv.html",
+      "is_directory": false,
+      "size": 19625,
+      "created_at": "Tue, 29 Dec 2026 20:24:54 -0000",
+      "updated_at": "Tue, 29 Dec 2026 20:24:54 -0000",
+      "sha1_hash": "539bb95071ec91db847bf81bb35c072a8a403ab2"
+    },
+    {
+      "path": "ekonomi2snv.pdf",
+      "is_directory": false,
+      "size": 154065,
+      "created_at": "Tue, 29 Dec 2026 20:23:20 -0000",
+      "updated_at": "Tue, 29 Dec 2026 20:23:20 -0000",
+      "sha1_hash": "b74aa0de5901ae5c31a6fb62e98aa71488f2df95"
+    },
+    {
       "path": "files.json",
       "is_directory": false,
       "size": 988786,
       "created_at": "Sun, 20 Sep 2026 19:54:26 -0000",
-      "updated_at": "Tue, 29 Dec 2026 12:26:23 -0000",
-      "sha1_hash": "78db81608ebc793dc917afff210b53bb0e50c7f3"
+      "updated_at": "Tue, 29 Dec 2026 20:15:24 -0000",
+      "sha1_hash": "26f610d3632cb645859b113e7699e18f4519f8c7"
     },
     {
       "path": "fuar",
@@ -9274,6 +9306,14 @@
       "created_at": "Sun, 24 May 2026 17:44:52 -0000",
       "updated_at": "Sun, 24 May 2026 17:44:52 -0000",
       "sha1_hash": "325cfbf8b4d14d23022694f0e8af7f94a0ea22dc"
+    },
+    {
+      "path": "sinavmga2.pdf",
+      "is_directory": false,
+      "size": 157311,
+      "created_at": "Tue, 29 Dec 2026 20:36:13 -0000",
+      "updated_at": "Tue, 29 Dec 2026 20:36:13 -0000",
+      "sha1_hash": "523aa2ac9da1744d286f7f2f9a8dc6daa1b6d683"
     },
     {
       "path": "style.css",
